@@ -1,0 +1,4 @@
+sonar \
+  -Dsonar.host.url=http://localhost:9000 \
+  -Dsonar.token=sqp_da1621c8360bbfde66c6b25bb0640c072a736359 \
+  -Dsonar.projectKey=frontend-test
